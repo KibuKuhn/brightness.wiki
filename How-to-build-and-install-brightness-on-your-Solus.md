@@ -13,7 +13,8 @@
 13. Click _Help_ to open the help menu
 14. Click _Exit_ to exit the app
 15. Uninstall maven (in case you don't need it for something else)
-16. Move folder _brightness-master_ into your favourite place and rename it to _brightness_
+16. Create a folder _brightness_ e.g. in your home directory
+17. Copy _brightness-1.0.0.jar_, _run.sh_ and _brightness36.png_ into this folder 
 17. Delete folder _install_
 
 **Create a starter**
