@@ -1,5 +1,5 @@
-1. Install Java Development Kit 11. Search `openjdk-11` in the repo
-2. Install Apache Maven. Search `apache-maven` in the repo
+1. Install Java Development Kit 11: Search `openjdk-11` in the repo
+2. Install Apache Maven: Search `apache-maven` in the repo
 3. Create a folder in your home directory, e.g. `install`
 4. In the project page hit the green _Code_ button and select _Download ZIP_
 5. Unzip the file into folder _install_ You will get folder _brightness-master_
