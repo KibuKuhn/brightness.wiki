@@ -14,6 +14,7 @@
 14. Click _Exit_ to exit the app
 15. Uninstall maven (in case you don't need it for something else)
 16. Move folder _brightness-master_ into your favourite place and rename it to _brightness_
+17. Delete folder _install_
 
 **Create a starter**
 1. Install _alacarte_ from the repo
