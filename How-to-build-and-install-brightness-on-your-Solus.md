@@ -13,6 +13,8 @@
 13. Click _Help_ to open the help menu
 14. Click _Exit_ to exit the app
 
+**Create a starter**
+
 
 
 
