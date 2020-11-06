@@ -12,8 +12,10 @@
 12. Right-click on the icon to open the settings menu
 13. Click _Help_ to open the help menu
 14. Click _Exit_ to exit the app
+15. Uninstall maven (in case you don't need it for something else)
 
 **Create a starter**
+1. Install _alacarte_ from the repo
 
 
 
