@@ -8,7 +8,7 @@
 8. Go to folder _target_
 9. You should now have _brightness-1.0.0.jar_
 10. Invoke `java -jar brightness-1.0.0.jar`
-11. You should now see ![brightness36.png](https://github.com/KibuKuhn/brightness/brightness36.png) in the system tray
+11. You should now see ![brightness36.png](https://github.com/KibuKuhn/brightness/blob/master/brightness36.png) in the system tray
 12. Right-click on the icon to open the settings menu
 13. Click _Help_ to open the help menu
 14. Click _Exit_ to exit the app
