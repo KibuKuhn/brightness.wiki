@@ -13,10 +13,15 @@
 13. Click _Help_ to open the help menu
 14. Click _Exit_ to exit the app
 15. Uninstall maven (in case you don't need it for something else)
+16. Move folder _brightness-master_ into your favourite place and rename it to _brightness_
 
 **Create a starter**
 1. Install _alacarte_ from the repo
-
+2. Select a menu and create a new entry
+3. Under _Command_ select path to _run.sh_ in the _brightness_ folder
+4. Select _brightness36.png_ in the _brightness_ folder as application icon
+5. Press OK
+6. Best you let start the app automatically when you log in
 
 
 
