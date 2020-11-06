@@ -1,3 +1,18 @@
-Welcome to the brightness wiki!
+1. Install Java Development Kit 11. Search `openjdk-11` in the repo
+2. Install Apache Maven. Search `apache-maven` in the repo
+3. Create a folder in your home directory, e.g. `install`
+4. In the project page hit the green _Code_ button and select _Download ZIP_
+5. Unzip the file into folder _install_ You will get folder _brightness-master_
+6. Got to _brightness-master_ and open a terminal
+7. Invoke `mvn install`
+8. Go to folder _target_
+9. You should now have _brightness-1.0.0.jar_
+10. Invoke `java -jar brightness-1.0.0.jar`
+11. You should now see ![brightness36.png](../brightness36.png) in the system tray
+12. Right-click on the icon to open the settings menu
+13. Click _Help_ to open the help menu
+14. Click _Exit_ to exit the app
+
+
 
 
