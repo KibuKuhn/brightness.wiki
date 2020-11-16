@@ -1,4 +1,4 @@
-0. Make sure you have install the _ System Tray_ app
+0. Make sure you have added the _ System Tray_ app
 1. Install Java Development Kit 11: Search `openjdk-11` in the repo
 2. Install Apache Maven: Search `apache-maven` in the repo
 3. Create a folder in your home directory, e.g. `install`
