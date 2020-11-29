@@ -23,7 +23,7 @@
 1. Install _alacarte_ from the repo
 2. Select a menu and create a new entry
 3. Under _Command_ select path to _run.sh_ in the _brightness_ folder
-4. Select _brightness36.png_ in the _brightness_ folder as application icon
+4. Select _brightness36.png_ (or _brightness36_filled.png_ in case you have a dark theme) in the _brightness_ folder as application icon
 5. Press OK
 6. Best you let start the app automatically when you log in
 
